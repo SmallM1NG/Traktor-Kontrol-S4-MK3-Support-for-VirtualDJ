@@ -33,9 +33,9 @@ This project provides **almost complete** support for the **Native Instruments T
 > This project is open source under [GPLv3](LICENSE). Please comply with this license when using, modifying or distributing it.
 
 > [!WARNING]
-> This project is independently maintained by an enthusiast and is not affiliated with VirtualDJ or Native Instruments.  
+> This project is independently maintained by an enthusiast and is not affiliated with Atomix Productions or Native Instruments.  
 > This project only supports <strong>Windows x64</strong>, was developed against **VirtualDJ build 9005**, and has only been tested with builds **9005 / 9644**. Not all features are guaranteed to work correctly with every version. See [Supported Versions](Docs/md/SUPPORTED_VERSIONS.md) for details.  
-> Some features are experimental and have not undergone long-term testing. Stability issues may occur; you assume responsibility for any resulting losses.
+> Some features are **experimental and have not undergone long-term testing**. Stability issues may occur; you assume responsibility for any resulting losses.
 
 <a id="feature-showcase"></a>
 ## Feature Showcase ✨
@@ -158,13 +158,13 @@ This project only supports **VirtualDJ 2021 or later** on **Windows x64**, requi
 <p><strong>First, make sure NIHardwareService is installed on your system.</strong> It is usually installed alongside Traktor Pro or Controller Editor.</p>
 <p><strong>How to check:</strong> Press <code>Win + R</code>, enter <code>services.msc</code> and press Enter. Look for <strong>NIHardwareService</strong> in the Services list.</p>
 <ul>
-  <li><strong>Found:</strong> Confirm that its status is “Running”, then continue to the next step. If it is not running, right-click it, select “Start” and check again.</li>
+  <li><strong>Found:</strong> Confirm that its status is <strong>“Running”</strong>, then continue to the next step. If it is not running, right-click it, select “Start” and check again.</li>
   <li><strong>Not found:</strong> Install either of the following:
     <ul>
       <li><a href="https://www.native-instruments.com/en/products/traktor-pro/">Traktor Pro (Windows)</a></li>
       <li><a href="https://support.native-instruments.com/support/solutions/articles/69000882238-native-instruments-drivers-other-files#Controller-Editor">Controller Editor (Windows)</a></li>
     </ul>
-    After installation, reopen Services and check for NIHardwareService again. Continue only after confirming that it is present and running.
+    After installation, reopen Services and check for NIHardwareService again. Continue only after confirming that it is <strong>present and running</strong>.
   </li>
 </ul>
 
@@ -179,7 +179,7 @@ Download the latest **ZIP archive** from [Releases](https://github.com/SmallM1NG
 
 Before extracting, right-click the downloaded ZIP archive and select <strong>Properties</strong>. If an <strong>Unblock</strong> checkbox appears at the bottom of the General tab, select it and click <strong>Apply</strong> before extracting. If it is not present, extract normally. This prevents the downloaded-file security mark from blocking the helper EXE's elevation request without showing a UAC prompt.
 
-If you have already extracted the archive and the helper EXE will not start, close VirtualDJ, open the EXE's <strong>Properties</strong> and unblock it in the same way, then restart VirtualDJ.
+If you have already extracted the archive and the helper EXE will not start, <strong>close VirtualDJ</strong>, open the EXE's <strong>Properties</strong> and unblock it in the same way, then restart VirtualDJ.
 
 <strong>Extract all contents</strong> of the archive. It should contain the following files:
 
@@ -294,7 +294,7 @@ Select **S4MK3 Settings** as the PAD page in VirtualDJ. Use **Param 1** to cycle
 </tbody>
 </table>
 
-<p><strong>AUTO:</strong> Enable <code>AUTO ON/OFF</code> on Screen Switch. Using the corresponding controller browse knob opens the last browser page; loading or cloning a track from the controller restores the last non-browser page. Mouse and keyboard actions do not trigger this automatic page switching.</p>
+<p><strong>AUTO:</strong> Enable <code>AUTO ON/OFF</code> on Screen Switch. Using the corresponding controller browse knob opens the last browser page; loading or cloning a track from the controller restores the last non-browser page. <strong>Mouse and keyboard actions do not trigger</strong> this automatic page switching.</p>
 <p><strong>Preview windows:</strong> Select the <strong>Traktor Kontrol S4 MK3 Screen Preview (Default)</strong> skin, then use <code>SCREEN PREVIEW ON/OFF</code> on Screen Switch to show or hide previews. Use <code>PREVIEW: COMBINED / SEPARATE</code> to choose combined or separate windows. Windows are resizable; scaled previews are not guaranteed to match hardware screens pixel for pixel.</p>
 
 
@@ -341,13 +341,13 @@ Select **S4MK3 Settings** as the PAD page in VirtualDJ. Use **Param 1** to cycle
   <img src="Docs/images/settings/settings-01.png" width="600" alt="VirtualDJ Controller Settings">
   <br><b>VirtualDJ Controller Settings</b>
 </p>
-<p>The screenshots show example settings. The defaults below apply only when no saved value exists; existing settings are retained.</p>
+<p>The screenshots show <strong>example settings</strong>. The defaults below apply <strong>only when no saved value exists</strong>; existing settings are retained.</p>
 <table>
 <thead><tr><th>Setting Name</th><th>Description</th><th>Default</th></tr></thead>
 <tbody>
 <tr><td><code>JogLEDRingMode</code></td><td>Set the Jog ring pointer mode. <strong>Traktor Style</strong> rotates at the speed selected in <strong>TTModeBaseSpeed</strong>, adjusted by Tempo. While touched, it follows manual movement; after release, automatic rotation resumes. With TT and <strong>TTModeReverse</strong> enabled, automatic rotation follows reverse / dump direction; otherwise it rotates forward. <strong>Pointer Position</strong> follows the software pointer position.</td><td>Pointer Position</td></tr>
-<tr><td><code>TTModeBaseSpeed</code></td><td>Set the platter rotation speed. Selecting <strong>33.3 / 45 RPM</strong> uses the corresponding base speed and adjusts it according to the Tempo fader position; <strong>BPM / 4</strong> is experimental and calculates the speed as the current BPM divided by four. The maximum is <strong>75 RPM</strong>; exceeding it stops the motor. Rotation resumes when the speed returns within range, TT is enabled and the track is playing.</td><td>33.3 RPM</td></tr>
-<tr><td><code>TTModeReverse</code></td><td>Select <strong>yes</strong> to enable or <strong>no</strong> to disable motor reversal with reverse / dump playback in TT mode. <strong>Experimental.</strong> Disabled by default; has no effect outside TT mode.</td><td>no</td></tr>
+<tr><td><code>TTModeBaseSpeed</code></td><td>Set the platter rotation speed. Selecting <strong>33.3 / 45 RPM</strong> uses the corresponding base speed and adjusts it according to the Tempo fader position; <strong>BPM / 4</strong> is <strong>experimental</strong> and calculates the speed as the current BPM divided by four. The maximum is <strong>75 RPM</strong>; exceeding it stops the motor. Rotation resumes when the speed returns within range, TT is enabled and the track is playing.</td><td>33.3 RPM</td></tr>
+<tr><td><code>TTModeReverse</code></td><td>Select <strong>yes</strong> to enable or <strong>no</strong> to disable motor reversal with reverse / dump playback in TT mode. <strong>Experimental.</strong> Disabled by default; <strong>has no effect outside TT mode</strong>.</td><td>no</td></tr>
 <tr><td><code>TicksWhenNudging</code></td><td>Set the haptic ticks during playback in Jog mode. Select <strong>None</strong> to disable them, <strong>Coarse</strong> for coarse ticks, or <strong>Fine</strong> for fine ticks. Applies to both Jog wheels.</td><td>None</td></tr>
 <tr><td><code>JogwheelTension</code></td><td>Set the rotation resistance for both Jog wheels by entering an integer from <strong>0 to 255</strong>. Higher values increase resistance; 0 is the lightest.</td><td>0</td></tr>
 <tr><td><code>HapticHotcues</code></td><td>Set whether Cue point haptic feedback is enabled: select <strong>yes</strong> to enable it or <strong>no</strong> to disable it. Feedback is provided at the main Cue, <strong>Hotcue points 1–8</strong> and the start/end points of <strong>Saved Loop 1–8</strong>.</td><td>no</td></tr>
@@ -371,12 +371,12 @@ The repository also provides [mapping files for this project](VirtualDJ/Mappers)
 **Known Issues**
 
 1. **Jog rim nudging in TT mode:** With TT enabled, touching the side of the platter cannot temporarily speed up or slow down playback. I tried several approaches, but each had stability issues. With limited energy left to keep trying, I have put this aside for now.
-2. **HapticHotcues point detection:** Only Hotcue / Saved Loop points numbered 1–8 are supported; marker-only or hidden points are not supported. A Hotcue set while a Loop is active behaves like a Saved Loop, but its Loop length cannot be read correctly. Restart VirtualDJ and let it automatically become a Saved Loop before its length can be read correctly.
+2. **HapticHotcues point detection:** Only **Hotcue / Saved Loop points numbered 1–8** are supported; marker-only or hidden points are not supported. A Hotcue set while a Loop is active behaves like a Saved Loop, but its Loop length cannot be read correctly. **Restart VirtualDJ** and let it automatically become a Saved Loop before its length can be read correctly.
 
 **Limits and Experimental Features**
 
 1. **Motor speed limit:** The motor speed limit is <strong>75 RPM (300 BPM ÷ 4)</strong> and applies to all speed modes. This limit is imposed because it is unclear whether higher speeds could damage the motor. If the speed about to be sent to the motor exceeds the limit, it is rejected and the motor stops immediately. Once the speed returns within the limit, rotation resumes automatically while TT mode is enabled and the track is playing.
-2. **Experimental features:** Motor reverse (`TTModeReverse`) and **BPM / 4** speed mode have not undergone long-term testing, and their stability is not guaranteed. Use them at your discretion and at your own risk.
+2. **Experimental features:** Motor reverse (`TTModeReverse`) and **BPM / 4** speed mode **have not undergone long-term testing, and their stability is not guaranteed**. Use them at your discretion and at your own risk.
 
 
 ---
@@ -388,7 +388,7 @@ Check the [FAQ](Docs/md/FAQ.md) and Known Issues above first. If the problem rem
 
 - **Versions:** Project, VirtualDJ, Windows and NIHardwareService versions.
 - **Problem details:** Describe what happened, whether it can be reproduced, the steps to reproduce it, and include relevant screenshots or other supporting information.
-- **Runtime logs:** Attach the DLL/EXE logs from `Plugins64\AutoStart` in your VirtualDJ data folder and note when the problem occurred.
+- **Runtime logs:** Attach the DLL/EXE logs from `Plugins64\AutoStart` in your VirtualDJ data folder and **note when the problem occurred**.
 
 ---
 

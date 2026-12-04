@@ -33,9 +33,9 @@
 > 本项目以 [GPLv3](LICENSE) 开源，使用、修改或分发时请遵守该协议。
 
 > [!WARNING]
-> 本项目由爱好者自行维护，与 VirtualDJ、Native Instruments 公司无任何关系。  
+> 本项目由爱好者自行维护，与 Atomix Productions、Native Instruments 公司无任何关系。  
 > 本项目仅支持 <strong>Windows x64</strong>，基于 **VirtualDJ 9005** 版本开发，且仅在 **9005 / 9644** 版本下测试过，不保证全部功能在任意版本中都能正常使用。具体请查看[支持版本](Docs/md/SUPPORTED_VERSIONS_zh.md)。  
-> 本项目部分功能为实验性功能，未经长期测试，可能出现稳定性问题，请自行承担由此造成的损失。
+> 本项目部分功能为**实验性功能，未经长期测试**，可能出现稳定性问题，请自行承担由此造成的损失。
 
 <a id="功能展示"></a>
 ## 功能展示 ✨
@@ -158,13 +158,13 @@
 <p><strong>先确认系统已安装 NIHardwareService</strong>。通常在安装 Traktor Pro 或 Controller Editor 时，该服务会一并安装。</p>
 <p><strong>检查方法：</strong>按 <code>Win + R</code>，输入 <code>services.msc</code> 并回车，在“服务”列表中查找 <strong>NIHardwareService</strong>。</p>
 <ul>
-  <li><strong>已找到：</strong>确认服务处于“正在运行”状态，然后继续下一步；如果尚未运行，右键选择“启动”后再次确认。</li>
+  <li><strong>已找到：</strong>确认服务处于<strong>“正在运行”</strong>状态，然后继续下一步；如果尚未运行，右键选择“启动”后再次确认。</li>
   <li><strong>未找到：</strong>安装以下任一软件：
     <ul>
       <li><a href="https://www.native-instruments.com/zh/products/traktor-pro">Traktor Pro（Windows 版）</a></li>
       <li><a href="https://support.native-instruments.com/support/solutions/articles/69000882238-native-instruments-drivers-other-files#Controller-Editor">Controller Editor（Windows 版）</a></li>
     </ul>
-    安装完成后，再次打开“服务”检查 NIHardwareService。确认已存在并正在运行后，再继续下一步。
+    安装完成后，再次打开“服务”检查 NIHardwareService。确认<strong>已存在并正在运行</strong>后，再继续下一步。
   </li>
 </ul>
 
@@ -179,7 +179,7 @@
 
 解压前，先右键下载的 ZIP 压缩包，打开<strong>属性</strong>。如果“常规”页底部有<strong>解除锁定</strong>选项，请勾选并点击<strong>应用</strong>后再解压；如果没有该选项，正常解压即可。这样可以避免下载文件的安全标记导致配套 EXE 无法提权启动，且不显示 UAC 提示。
 
-如果已经解压且配套 EXE 无法启动，请先关闭 VirtualDJ，再打开该 EXE 的<strong>属性</strong>，按相同方法解除锁定，然后重新启动 VirtualDJ。
+如果已经解压且配套 EXE 无法启动，请先<strong>关闭 VirtualDJ</strong>，再打开该 EXE 的<strong>属性</strong>，按相同方法解除锁定，然后重新启动 VirtualDJ。
 
 <strong>完整解压</strong>压缩包内的内容，应包含以下文件：
 
@@ -294,7 +294,7 @@ S4MK3 Settings.xml
 </tbody>
 </table>
 
-<p><strong>AUTO</strong>：在 Screen Switch 中开启 <code>AUTO ON/OFF</code> 后，操作对应侧浏览旋钮会进入上一次的浏览器页面，使用控制器加载 / 克隆歌曲后返回上一次非浏览器页面。鼠标、键盘操作不触发此自动切页流程。</p>
+<p><strong>AUTO</strong>：在 Screen Switch 中开启 <code>AUTO ON/OFF</code> 后，操作对应侧浏览旋钮会进入上一次的浏览器页面，使用控制器加载 / 克隆歌曲后返回上一次非浏览器页面。<strong>鼠标、键盘操作不触发</strong>此自动切页流程。</p>
 <p><strong>预览窗口</strong>：选用 <strong>Traktor Kontrol S4 MK3 Screen Preview (Default)</strong> 皮肤后，在 Screen Switch 中使用 <code>SCREEN PREVIEW ON/OFF</code> 开关预览，使用 <code>PREVIEW: COMBINED / SEPARATE</code> 选择合并或独立窗口。窗口允许调整大小；缩放后不保证与实体屏幕逐像素一致。</p>
 
 
@@ -342,13 +342,13 @@ S4MK3 Settings.xml
   <img src="Docs/images/settings/settings-01.png" width="600" alt="VirtualDJ 控制器设置页面">
   <br><b>VirtualDJ 控制器设置页面</b>
 </p>
-<p>截图中的选中值仅为示例。下表默认值仅适用于没有保存值的情况，已有设置会继续保留。</p>
+<p>截图中的选中值<strong>仅为示例</strong>。下表默认值<strong>仅适用于没有保存值的情况</strong>，已有设置会继续保留。</p>
 <table>
 <thead><tr><th>设置项名称</th><th>说明</th><th>默认值</th></tr></thead>
 <tbody>
 <tr><td><code>JogLEDRingMode</code></td><td>设置 Jog 灯环指针模式。<strong>Traktor Style</strong> 按 <strong>TTModeBaseSpeed</strong> 所选转速并依据 Tempo 位置旋转；触摸时跟随手动位移，松手后恢复自动旋转，TT 与 <strong>TTModeReverse</strong> 均开启时，自动旋转跟随反转 / Dump 方向，否则保持正转。<strong>Pointer Position</strong> 完全跟随软件内的指针位置。</td><td>Pointer Position</td></tr>
-<tr><td><code>TTModeBaseSpeed</code></td><td>设置碟盘旋转速度，选择 <strong>33.3 / 45 RPM</strong> 时会以对应速度并依据 Tempo 位置调整转速；选择 <strong>BPM / 4</strong> 时按当前 BPM ÷ 4 计算转速，此模式为实验性功能。最高支持 <strong>75 RPM</strong>，超出时停止电机；转速恢复范围内且 TT 开启、歌曲播放时恢复旋转。</td><td>33.3 RPM</td></tr>
-<tr><td><code>TTModeReverse</code></td><td>选项为 <strong>yes</strong> / <strong>no</strong>，开启属于实验性功能。允许电机在 TT 模式下跟随反转 / Dump 播放方向。默认关闭；非 TT 模式下不生效。</td><td>no</td></tr>
+<tr><td><code>TTModeBaseSpeed</code></td><td>设置碟盘旋转速度，选择 <strong>33.3 / 45 RPM</strong> 时会以对应速度并依据 Tempo 位置调整转速；选择 <strong>BPM / 4</strong> 时按当前 BPM ÷ 4 计算转速，此模式为<strong>实验性功能</strong>。最高支持 <strong>75 RPM</strong>，超出时停止电机；转速恢复范围内且 TT 开启、歌曲播放时恢复旋转。</td><td>33.3 RPM</td></tr>
+<tr><td><code>TTModeReverse</code></td><td>选项为 <strong>yes</strong> / <strong>no</strong>，开启属于<strong>实验性功能</strong>。允许电机在 TT 模式下跟随反转 / Dump 播放方向。默认关闭；<strong>非 TT 模式下不生效</strong>。</td><td>no</td></tr>
 <tr><td><code>TicksWhenNudging</code></td><td>设置 Jog 模式下播放期间的刻度触感，选择 <strong>None</strong> 关闭，<strong>Coarse</strong> 为粗刻度，<strong>Fine</strong> 为细刻度，同时应用于左右两侧 Jog。</td><td>None</td></tr>
 <tr><td><code>JogwheelTension</code></td><td>设置左右两侧 Jog 的旋转阻力，输入 <strong>0–255</strong> 的整数，数值越大阻力越大，0 为最轻。</td><td>0</td></tr>
 <tr><td><code>HapticHotcues</code></td><td>设置是否启用 Cue 点触觉反馈，选择 <strong>yes</strong> 开启、<strong>no</strong> 关闭；开启后在主 Cue、<strong>Hotcue 1–8</strong> 及 <strong>Saved Loop 1–8</strong> 的起止点提供触觉反馈。</td><td>no</td></tr>
@@ -372,12 +372,12 @@ S4MK3 Settings.xml
 **当前已知问题**
 
 1. **TT 模式下的侧面微调**：启用 TT 后，无法通过触摸碟盘侧面来临时加减速。我尝试了很多办法，但都有一些稳定性问题，加上暂时没有更多精力继续尝试，就先搁置了。
-2. **HapticHotcues 的点位识别**：当前仅支持编号为 1–8 的 Hotcue / Saved Loop，不支持仅标记或隐藏的点。如果在启用 Loop 时设置 Hotcue，虽然使用起来与 Saved Loop 没有区别，但无法正确获取 Loop 长度。需要重启 VirtualDJ，待其自动变为 Saved Loop 后，才能正确获取长度。
+2. **HapticHotcues 的点位识别**：当前仅支持**编号为 1–8 的 Hotcue / Saved Loop**，不支持仅标记或隐藏的点。如果在启用 Loop 时设置 Hotcue，虽然使用起来与 Saved Loop 没有区别，但无法正确获取 Loop 长度。需要**重启 VirtualDJ**，待其自动变为 Saved Loop 后，才能正确获取长度。
 
 **使用限制与实验性功能**
 
 1. **电机转速上限**：电机旋转速度的上限为 <strong>75 RPM（300 BPM ÷ 4）</strong>，适用于所有转速模式。由于尚不确定更高转速是否会损伤电机，因此设置了此上限。当准备发送给电机的转速超过上限时，会拒绝该转速并立即停止电机；转速恢复至限制范围内后，在 TT 模式开启且歌曲播放时自动恢复旋转。
-2. **实验性功能**：电机反转（`TTModeReverse`）与 **BPM / 4** 转速模式未经过长期验证，不保证稳定性，请酌情使用并自行承担由此带来的风险。
+2. **实验性功能**：电机反转（`TTModeReverse`）与 **BPM / 4** 转速模式**未经过长期验证，不保证稳定性**，请酌情使用并自行承担由此带来的风险。
 
 
 ---
@@ -389,7 +389,7 @@ S4MK3 Settings.xml
 
 - **版本信息**：本项目、VirtualDJ、Windows 和 NIHardwareService 的版本。
 - **问题描述**：具体表现、是否可复现，复现步骤，以及对应截图等信息。
-- **运行日志**：附上 VirtualDJ 数据目录 `Plugins64\AutoStart` 中的 DLL / EXE 日志，并注明问题发生的时间。
+- **运行日志**：附上 VirtualDJ 数据目录 `Plugins64\AutoStart` 中的 DLL / EXE 日志，并**注明问题发生的时间**。
 
 ---
 
