@@ -7,7 +7,7 @@
 	<a href="https://github.com/SmallM1NG/Traktor-Kontrol-S4-MK3-Support-for-VirtualDJ/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/SmallM1NG/Traktor-Kontrol-S4-MK3-Support-for-VirtualDJ?color=brightgreen&label=Latest&style=for-the-badge"></a>
 	<img alt="C++17" src="https://img.shields.io/badge/C%2B%2B-17-00599C.svg?logo=cplusplus&logoColor=white&style=for-the-badge">
 	<img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-0078D6.svg?logo=windows&logoColor=white&style=for-the-badge">
-	<img alt="VirtualDJ 8" src="https://img.shields.io/badge/VirtualDJ-8-E60000.svg?style=for-the-badge">
+	<img alt="VirtualDJ 2021+" src="https://img.shields.io/badge/VirtualDJ-2021%2B-E60000.svg?style=for-the-badge">
 	<img alt="License GPLv3" src="https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge">
 	<a href="https://github.com/SmallM1NG/Traktor-Kontrol-S4-MK3-Support-for-VirtualDJ/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/SmallM1NG/Traktor-Kontrol-S4-MK3-Support-for-VirtualDJ?style=for-the-badge"></a>
 </p>
